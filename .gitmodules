@@ -1,0 +1,3 @@
+[submodule "lib/lqr-activation-steering"]
+	path = lib/lqr-activation-steering
+	url = https://github.com/trustworthyrobotics/lqr-activation-steering
